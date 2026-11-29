@@ -586,6 +586,20 @@
               "size": 1282580
             }
           }
+        },
+        "1.8.5": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/techysy/CreditDaddy/releases/download/v1.8.5/CreditDaddy-Mac-Setup-1.8.5-x64.dmg",
+              "sha256": "82e46b76c6df9bc102e4ae3431e40b1c16413e547dd19c50b2ee13e027a2dd9b",
+              "size": 115474011
+            },
+            "arm": {
+              "download_url": "https://github.com/techysy/CreditDaddy/releases/download/v1.8.5/CreditDaddy-Mac-Setup-1.8.5-arm64.dmg",
+              "sha256": "57516f6c98a59ae6ca95cba88d23daa5f8866155f5a66bffb77be962b12f1fc3",
+              "size": 110708717
+            }
+          }
         }
       },
       "appname": "creditdaddy",
@@ -814,6 +828,20 @@
               "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.0/fonu_2.0.0_arm64.fpk",
               "sha256": "a88d7f311c5cff7766367f1c4676b87e6ae1717f93f3075085fa282f463b9ae4",
               "size": 33217760
+            }
+          }
+        },
+        "2.0.1": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.1/fonu_2.0.1_amd64.fpk",
+              "sha256": "4a9587181c421ccfb71b3bcbec8f873e160a9e7570b31efae530f5c7ce6f756f",
+              "size": 35297786
+            },
+            "arm": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.1/fonu_2.0.1_arm64.fpk",
+              "sha256": "04115ea1cac92ff6b5ba62db80277f3185db6ff9853989adfb47b94980d11b29",
+              "size": 33331581
             }
           }
         }
@@ -1529,6 +1557,15 @@
               "download_url": "https://github.com/veenyi/Fnos-Hermes-Studio/releases/download/v0.8.32-1/fnos-hermes-studio_v0.8.32-1.fpk",
               "sha256": "cd295ab6d47f58a244dd9ec67971099ddf67d9e361ff81e4998f132d4a9bdfd9",
               "size": 430841964
+            }
+          }
+        },
+        "0.8.32-2": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/veenyi/Fnos-Hermes-Studio/releases/download/v0.8.32-2/fnos-hermes-studio_v0.8.32-2.fpk",
+              "sha256": "eea94e10883332a62770d5f6bb4f2d888b1d1392a93ea8954a8af7dbc021d986",
+              "size": 431754633
             }
           }
         }
