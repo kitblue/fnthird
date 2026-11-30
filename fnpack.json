@@ -635,6 +635,15 @@
               "size": 147681
             }
           }
+        },
+        "1.4.11": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/mickeyttsc/fpk-update/releases/download/v1.4.11/fpk-update-1.4.11.fpk",
+              "sha256": "0152d9bc5008532b144138a4159e94c4bb921b7762254517ea243a18a8237173",
+              "size": 150687
+            }
+          }
         }
       },
       "appname": "fpk-update",
@@ -842,6 +851,20 @@
               "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.1/fonu_2.0.1_arm64.fpk",
               "sha256": "04115ea1cac92ff6b5ba62db80277f3185db6ff9853989adfb47b94980d11b29",
               "size": 33331581
+            }
+          }
+        },
+        "2.0.2": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.2/fonu_2.0.2_amd64.fpk",
+              "sha256": "b2dcbfd27ab0c844fab62b1be8083f1f42f03781490f94baa1f5d98680a56b39",
+              "size": 35392584
+            },
+            "arm": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.2/fonu_2.0.2_arm64.fpk",
+              "sha256": "646840d467be1046f80a01918fd7edb590e8ff236c0dce73d645494d53872fd7",
+              "size": 33419311
             }
           }
         }
@@ -1335,6 +1358,15 @@
               "size": 56605253
             }
           }
+        },
+        "7.0.0": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/pigeonbox/fnos/releases/download/v7.0.0/pigeonbox.fpk",
+              "sha256": "8ca9b3bb3ac6c7db49e2afea662f98eb5136ad5e28b3c7847bb1a8ee6f949980",
+              "size": 57810890
+            }
+          }
         }
       },
       "appname": "pigeonbox",
@@ -1711,6 +1743,20 @@
               "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.6/deepseek.harness-arm.fpk",
               "sha256": "3ee88368ce9e5176b0772e4243cd0ebb82fdd7fa5a7bdee6b9d17a75249123f3",
               "size": 8978213
+            }
+          }
+        },
+        "0.4.7": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.7/deepseek.harness-x86.fpk",
+              "sha256": "87d550f8412ead2b3a2512240f371c75c0e5bd1256c834f9bff2efd5331332f3",
+              "size": 9886416
+            },
+            "arm": {
+              "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.7/deepseek.harness-arm.fpk",
+              "sha256": "81f164eabe64f26fc22a8f3243e086fce04abfd0dd718d66f9176f7e621bb4b0",
+              "size": 8981032
             }
           }
         }
