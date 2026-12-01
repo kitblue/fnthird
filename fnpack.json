@@ -600,6 +600,20 @@
               "size": 110708717
             }
           }
+        },
+        "1.8.6": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/techysy/CreditDaddy/releases/download/v1.8.6/CreditDaddy-Mac-Setup-1.8.6-x64.dmg",
+              "sha256": "f2eedbbda54bca4e8bf363c4887b2559bf95ad351c59ce766679c59566d61b4e",
+              "size": 115530630
+            },
+            "arm": {
+              "download_url": "https://github.com/techysy/CreditDaddy/releases/download/v1.8.6/CreditDaddy-Mac-Setup-1.8.6-arm64.dmg",
+              "sha256": "66e5b19b44e2d66e00fd1fe3d5f2c5a70f9f355a0daa6503c5f502bbeb5dca34",
+              "size": 110764804
+            }
+          }
         }
       },
       "appname": "creditdaddy",
@@ -1367,6 +1381,15 @@
               "size": 57810890
             }
           }
+        },
+        "7.2.0": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/pigeonbox/fnos/releases/download/v7.2.0/pigeonbox.fpk",
+              "sha256": "a3d9d5e4b1ed57001147dfc13dfcd0158f53679c6b483308b62f33d6fd26aab8",
+              "size": 57811231
+            }
+          }
         }
       },
       "appname": "pigeonbox",
@@ -1600,6 +1623,15 @@
               "size": 431754633
             }
           }
+        },
+        "0.8.33-1": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/veenyi/Fnos-Hermes-Studio/releases/download/v0.8.33-1/fnos-hermes-studio_v0.8.33-1.fpk",
+              "sha256": "58e083d9477a0e2a68a89643f25c55625c3cbb4bc62cf1606ea457a1f1c2451f",
+              "size": 431845143
+            }
+          }
         }
       },
       "appname": "hermes-studio",
@@ -1757,6 +1789,20 @@
               "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.7/deepseek.harness-arm.fpk",
               "sha256": "81f164eabe64f26fc22a8f3243e086fce04abfd0dd718d66f9176f7e621bb4b0",
               "size": 8981032
+            }
+          }
+        },
+        "0.4.8": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.8/deepseek.harness-x86.fpk",
+              "sha256": "4f64a70605625c78afb1e835925981c598f8c9c9ba34339904dd489192b7ebcc",
+              "size": 9865600
+            },
+            "arm": {
+              "download_url": "https://github.com/yuexps/deepseek.harness.fnos/releases/download/v0.4.8/deepseek.harness-arm.fpk",
+              "sha256": "6ac5090a83fc7e5ed8c65b1148b249716fb020dcb382a7ec798ccfaf1cf4670b",
+              "size": 8981049
             }
           }
         }
