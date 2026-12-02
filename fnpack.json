@@ -1390,6 +1390,15 @@
               "size": 57811231
             }
           }
+        },
+        "7.3.0": {
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/pigeonbox/fnos/releases/download/v7.3.0/pigeonbox.fpk",
+              "sha256": "f916f935f1b3c0e8089caa241fff636edc8835b98cae8797aefac7324b8adb82",
+              "size": 57816818
+            }
+          }
         }
       },
       "appname": "pigeonbox",
@@ -3711,6 +3720,20 @@
               "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.1/Router2API_v2.2.1_arm64.fpk",
               "sha256": "0eab27397571ca73c18fc1bf37ffdc6758f9811acafee22b5aeeaafb2fe2fb42",
               "size": 71020954
+            }
+          }
+        },
+        "Router2API-2.2.3": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.3/Router2API_v2.2.3_amd64.fpk",
+              "sha256": "731046778f9b7b2ac2a262ebda42a6558e8286de4c9ccda1283cb28a1bbf27c5",
+              "size": 73771248
+            },
+            "arm": {
+              "download_url": "https://github.com/yoqie/FFFFFFFFNNNN/releases/download/Router2API-2.2.3/Router2API_v2.2.3_arm64.fpk",
+              "sha256": "7d5a56fd595da1cb2f97dc10eb5d53548e0007cba848002a2f5dd661bd7a57ee",
+              "size": 71042511
             }
           }
         }
