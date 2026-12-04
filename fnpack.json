@@ -881,6 +881,20 @@
               "size": 33419311
             }
           }
+        },
+        "2.0.3": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.3/fonu_2.0.3_amd64.fpk",
+              "sha256": "f63f0a698a73cc36a369e3d045a41cc0a0d12f9095ee44efeecb8d1654fffd8c",
+              "size": 35391606
+            },
+            "arm": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v2.0.3/fonu_2.0.3_arm64.fpk",
+              "sha256": "6676b0e30797c1b6d1fd0fafffa2b4a55f37e1884013e59896bb2bc66118a9cb",
+              "size": 33418922
+            }
+          }
         }
       },
       "appname": "fonu",
@@ -1962,6 +1976,15 @@
               "download_url": "https://github.com/Mike-hd123/FnDepot/releases/download/hyatlas-v5.0.0-1/hyatlas-5.0.0-1-x86.fpk",
               "sha256": "4ee0a69595b1f621e842d5aacc4f61680f558c62515b230219fba1a02f744835",
               "size": 243464854
+            }
+          }
+        },
+        "2026.12.03": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/Mike-hd123/FnDepot/releases/download/v2026.12.03/hyatlas-5.0.0-1-x86.fpk",
+              "sha256": "a53e0d401a88181ecab59f1812f4a86e48a3de847fee0f42ce82719da25441de",
+              "size": 239669421
             }
           }
         }
