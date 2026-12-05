@@ -895,6 +895,20 @@
               "size": 33418922
             }
           }
+        },
+        "3.0.1": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v3.0.1/fonu_3.0.1_amd64.fpk",
+              "sha256": "936b2feb12b35962aa0874e4e203a3b81a891b8525ff7b55399d479eb615ca1d",
+              "size": 37019010
+            },
+            "arm": {
+              "download_url": "https://github.com/O96u/Fonu/releases/download/v3.0.1/fonu_3.0.1_arm64.fpk",
+              "sha256": "344c45d44bdd9a5368f40f93d68d96b45b4d01ad070a79e2a9cfe9b800b4ce5e",
+              "size": 34522335
+            }
+          }
         }
       },
       "appname": "fonu",
